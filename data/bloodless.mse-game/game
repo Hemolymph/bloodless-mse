@@ -1,0 +1,14 @@
+mse version: 2.5.0
+short name: Bloodless
+full name: Bloodless
+installer group: bloodless/game files
+position hint: 01
+
+version: 0.0.1
+
+# init script:
+
+### Includes
+
+include file: card_fields
+include file: set_fields

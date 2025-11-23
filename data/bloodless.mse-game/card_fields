@@ -1,0 +1,127 @@
+card field:
+	type: 					text
+	name: 					full name
+	description: 			The name of the card
+	save value: 			false
+	show statistics: 		false
+	editable: 				false
+	card list allow:	 	true
+	card list visible: 		true
+	card list name: 		Name
+	card list column: 		1
+	card list width: 		150
+	script: card.name
+
+card field:
+	type: 					text
+	name: 					cost
+	description: 			The blood cost of the card
+	position hint: 			1
+	card list visible: 		true
+	card list column: 		2
+	card list alignment:	right
+	card list width: 		50
+	card list name: 		Cost
+
+card field:
+	type: 				image
+	name: 				art
+	show statistics: 	false
+	description: 		The art of the card
+
+card field:
+	type:					text
+	name: 					name
+	identifying: 			true
+	show statistics: 		false
+	description: 			The name of the card
+
+card field:
+	type:						text
+	name:					 	alias
+	card list visible: 			false
+	show statistics: 			false
+	description: 				The alias of the card
+
+card field:
+	type:					text
+	name: 					type
+	position hint:			30
+	show statistics: 		false
+	description:			The type of the card
+
+card field:
+	type:						text
+	name:						rule text
+	show statistics:			false
+	multi line:					true
+	description:				The rules text for the card
+
+card field:
+	type:						text
+	name:						flavor text
+	show statistics:			false
+	multi line:					true
+	description:				The flavor text for the card
+
+card field:
+	type:						text
+	name:						text
+	multi line:					true
+	save value:					false
+	show statistics:			false
+	position hint:				105
+	description:				The rules and flavor text for the card; use up and down arrows to switch
+	script:
+		combined_editor(field1: card.rule_text, separator: "<line>\n</line>", field2: card.flavor_text)
+
+card field:
+	type:						text
+	name:						sorted notes
+	multi line:					true
+	save value:					false
+	show statistics:			false
+	script:						card.notes
+	description:				A mirror of card notes to make it sortable.
+
+card field:
+	type:						text
+	name:						health
+	show statistics:			false
+	icon:						stats/heart.png
+	description:				The health of a creature
+
+card field:
+	type:						text
+	name:						power
+	icon:						knife.png
+	show statistics:			false
+	description:				The power of a creature
+
+card field:
+	type:						text
+	name:						defense
+	show statistics:			false
+	icon:						stats/shield.png
+	description:				The defense of a creature
+
+card field:
+	type:						text
+	name:						set code
+	editable:					false
+	save value:					false
+	show statistics:			false
+
+card field:
+	type:						text
+	name:						illustrator
+	position hint:				210
+	default:					set.artist
+	description:				Illustrator of this card, the default value can be changed on the 'set info' tab
+	show statistics:			false
+
+card field:
+	type:						text
+	name:						copyright
+	default:					set.copyright
+	show statistics:			false

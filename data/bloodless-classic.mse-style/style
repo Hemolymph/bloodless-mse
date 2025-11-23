@@ -1,0 +1,57 @@
+mse version: 2.5.0
+game: bloodless
+short name: Classic
+full name: Classic Bloodless
+installer group: bloodless/classic style
+position hint: 01
+icon: classic_frame.png
+
+version: 0.0.1
+depends on:
+	package: bloodless.mse-game
+	version: 0.0.1
+
+# init script:
+
+card width: 747
+card height: 1044
+card dpi: 300
+
+card style:
+	##### Artwork
+	art:
+		left:	60
+		top:	110
+		width:	627
+		height:	390
+		z index: 1
+	name:
+		left: 50
+		top: 0
+		width: 647
+		height: 100
+		z index: 1
+		alignment: center middle
+		font:
+			name: Upheaval TT (BRK)
+			size: 54
+			weight: normal
+			color: rgb(0,0,0)
+
+styling field:
+	type: choice
+	name: frame
+	editable: true
+	choice: classic
+	initial: classic
+
+styling style:
+	frame:
+		top: 0
+		left: 0
+		width: 747
+		height: 1044
+		z index: -1
+		render style: image
+		choice images:
+			classic: classic_frame.png
